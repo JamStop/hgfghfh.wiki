@@ -10,14 +10,14 @@ Music visualizers often bring a little bit more character into songs. Because of
 The app's main draw is its novel idea and technical prowess. The user will download it for the sake of trying out the music visualization. On first launch, the app goes straight into tutorial, in which all the user has to do is press a button, hold up the camera, and let a built in song play (hopefully optimally), after which the user should be satisfied. Because of the ability to use local songs, the user will be able to test with other songs as well. In the future, perhaps integration of streaming services could be added.
 
 ## Technical
-# External Services
+### External Services
 Audiokit and Vuforia (AR)
-# Screens
+### Screens
 Camera Screen, has song and album and play button. Use tab bar (maybe). 
 Song chooser screen, access local files and choose song.
 Settings screen, I guess.
-# View/View Controllers/Classes
-# Data Models
+### View/View Controllers/Classes
+### Data Models
 
 ## MVP
 Week 3: Audio Testing
