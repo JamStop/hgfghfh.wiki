@@ -17,6 +17,10 @@ Camera Screen, has song and album and play button. Use tab bar (maybe).
 Song chooser screen, access local files and choose song.
 Settings screen, I guess.
 ### View/View Controllers/Classes
+Camera View - For the main menu, blurs out of focus when not live-rendering
+Showcase view - Displays song info, tab bar, and play button
+Song select - Selects song
+Info screen - Just in case credits needed
 ### Data Models
 
 ## MVP
