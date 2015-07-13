@@ -22,6 +22,7 @@ Showcase view - Displays song info, tab bar, and play button
 Song select - Selects song
 Info screen - Just in case credits needed
 ### Data Models
+Not using parse atm
 
 ## MVP
 Week 3: Audio Testing
